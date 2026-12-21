@@ -1,0 +1,20 @@
+[*] GTKWave display configuration for 'apio sim top_tb.v'
+[*] THIS FILE WAS GENERATED AUTOMATICALLY BY APIO.
+[*] DO NOT EDIT IT MANUALLY!
+[*] To customize this file, run 'apio sim top_tb.v'
+[*] and save the file from GTKWave.
+
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+
+[*]
+top_tb.btn[1:0]
+top_tb.clk
+top_tb.CLK_CYCLE
+top_tb.DEBOUNDE_COUNTER_VALUE
+top_tb.DEBOUNDE_CYCLE
+top_tb.H_CLK_CYCLE
+top_tb.i[31:0]
+top_tb.led[2:0]
+top_tb.LED_COUNTER_VALUE
+top_tb.SIM_DURATION
+top_tb.TWO_CLK_CYCLE

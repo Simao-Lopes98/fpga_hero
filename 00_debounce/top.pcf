@@ -1,0 +1,14 @@
+# PCF for the top and debounce blocks
+
+# Osc
+set_io          clk         21
+
+
+# LEDs
+set_io          led[0]      99
+set_io          led[1]      98
+set_io          led[2]      97
+
+#IO
+set_io          btn[0]      78
+set_io          btn[1]      79

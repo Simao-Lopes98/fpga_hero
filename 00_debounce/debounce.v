@@ -5,13 +5,13 @@ Inputs  in and clk
 Outputs out_db (debouced)
 
 
-ICeStick CLK = 12 MHz -> fs = 1/12 MHZ = 0.833 ns
-Stabilizing time = 0.5s
-So, COUNTER_VALUE ~= 600M
+ICeStick CLK = 12 MHz -> fs = 1/12 MHZ = 83,33 ns
+Stabilizing time = 10ms
+So, COUNTER_VALUE ~= 120005
 Can be represented in a reg with size = log2(COUNTER_VALUE) + 1
 */
 
-`define BENCH
+// `define BENCH
 
 module debounce (
     input   in,
@@ -23,7 +23,7 @@ module debounce (
     `ifdef BENCH
     localparam COUNTER_VALUE = 5;
     `else
-    localparam COUNTER_VALUE = 600_000_000;
+    localparam COUNTER_VALUE = 120005;
     `endif
     
     localparam HIGH          = 'b1;

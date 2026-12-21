@@ -16,10 +16,12 @@ module top (
     localparam LOW           = 'b0;
 
     // Invert logic
-    wire start_btn  = btn[0];
-    wire rst_btn    = btn[1];
+    wire start_btn  = ~btn[0];
+    wire rst_btn    = ~btn[1];
 
     reg db_start_out;
+    // Stores the old value of the start btn
+    reg start_btn_old;
     reg db_rst_out;
     reg [2:0] counter;
 
@@ -39,9 +41,12 @@ module top (
     );
 
     always @(posedge clk ) begin
-        if (db_start_out == HIGH) begin
+        if (db_start_out == HIGH && start_btn_old != db_start_out) begin
             // Expecting it to roll-over
             counter <= counter + 1;
+            start_btn_old <= db_start_out;
+        end else begin
+            start_btn_old <= db_start_out;
         end
         if (db_rst_out == HIGH) begin
             counter <= 0;

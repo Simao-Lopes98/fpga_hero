@@ -26,7 +26,7 @@ module top_tb ();
     localparam TWO_CLK_CYCLE    = CLK_CYCLE * 2;
     localparam DEBOUNDE_CYCLE   = CLK_CYCLE * DEBOUNDE_COUNTER_VALUE;
 
-    // Inputs
+    // Inputs (TODO: Invert logic)
     reg [1:0]   btn;
     reg         clk;
     

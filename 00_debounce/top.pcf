@@ -10,5 +10,5 @@ set_io          led[1]      98
 set_io          led[2]      97
 
 #IO
-set_io          btn[0]      78
-set_io          btn[1]      79
+set_io -pullup yes    btn[0]      78
+set_io -pullup yes    btn[1]      79

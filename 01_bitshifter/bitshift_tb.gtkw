@@ -1,0 +1,14 @@
+[*] GTKWave display configuration for 'apio sim bitshift_tb.v'
+[*] THIS FILE WAS GENERATED AUTOMATICALLY BY APIO.
+[*] DO NOT EDIT IT MANUALLY!
+[*] To customize this file, run 'apio sim bitshift_tb.v'
+[*] and save the file from GTKWave.
+
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+
+[*]
+bitshift_tb.clk
+bitshift_tb.in
+bitshift_tb.qs[2:0]
+bitshift_tb.reset
+bitshift_tb.test_input[3:0]

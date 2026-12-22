@@ -104,7 +104,7 @@ fpga_hero/
 
 ### Part 1 — Catching up
 
-#### 1. Button press counter
+#### 1. Button press counter - Done ✅
 
 Send a raw button input through a 2-flip-flop synchroniser, debounce it, and generate
 a single-cycle pulse on each press. Count the presses on the 5 LEDs.
@@ -115,7 +115,7 @@ a single-cycle pulse on each press. Count the presses on the 5 LEDs.
 - **Done when:** a testbench task `press(bounce_cycles)` simulates bouncy presses at
   random times, and the count matches the number of presses exactly.
 
-#### 2. Blocking vs non-blocking puzzle
+#### 2. Blocking vs non-blocking puzzle - Done ✅
 
 - **(a)** Write a 3-stage shift register 4 ways: blocking / non-blocking × statements
   in forward / reverse order. *Predict before simulating* which ones are really

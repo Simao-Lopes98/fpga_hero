@@ -1,0 +1,13 @@
+# PCF
+
+# Osc
+set_io          clk         21
+
+# LEDs
+set_io          qs[0]      99
+set_io          qs[1]      98
+set_io          qs[2]      97
+
+#IO
+set_io -pullup yes    in        78
+set_io -pullup yes    reset     79

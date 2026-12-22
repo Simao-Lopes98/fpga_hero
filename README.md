@@ -125,7 +125,7 @@ a single-cycle pulse on each press. Count the presses on the 5 LEDs.
 - **Refreshes:** the semantics behind the softcore's reset bug.
 - **Done when:** predictions match reality, and I can explain each case in one sentence.
 
-#### 3. Parameterised counter
+#### 3. Parameterised counter - Done ✅
 
 `WIDTH` parameter, up/down, enable, synchronous load, synchronous reset.
 

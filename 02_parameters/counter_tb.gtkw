@@ -1,0 +1,16 @@
+[*] GTKWave display configuration for 'apio sim counter_tb.v'
+[*] THIS FILE WAS GENERATED AUTOMATICALLY BY APIO.
+[*] DO NOT EDIT IT MANUALLY!
+[*] To customize this file, run 'apio sim counter_tb.v'
+[*] and save the file from GTKWave.
+
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+
+[*]
+counter_tb.clk
+counter_tb.enable
+counter_tb.load[7:0]
+counter_tb.load_en
+counter_tb.reset
+counter_tb.up_down
+counter_tb.val_out[7:0]
